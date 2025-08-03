@@ -49,3 +49,14 @@ Please submit both a link to your repository and a link to the live site. Also p
 
 * [Bootstrap Documentation](https://getbootstrap.com/docs/5.1/getting-started/introduction/)
 * [Bootstrap Grid System on W3 Schools](https://www.w3schools.com/bootstrap/bootstrap_grid_system.asp)
+
+## Bootstrap Components Used
+
+- **Navbar**: Used a mobile-responsive dark navbar with collapsible menu.
+- **Grid System**: Used responsive columns to layout the Interests section using `col-md-4`.
+- **Cards**: Used Bootstrap cards for each hobby/interest.
+- **Buttons**: Used buttons in the header and career goals section.
+- **Spacing Utilities**: Applied Bootstrap classes like `py-5`, `mt-3`, `mb-4`, `g-4`, etc., to control spacing.
+
+## Live Site
+[https://rosyhern897.github.io/m14-hw14-hernandez-rosaline](https://rosyhern897.github.io/m14-hw14-hernandez-rosaline)
